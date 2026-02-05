@@ -1,0 +1,100 @@
+{
+    "_meta": {
+        "models": {
+            "history": "Timeline events showing the company's growth since 1982.",
+            "values": "Key reasons why clients choose Triple Mirrors.",
+            "services": "Detailed breakdown of the 4 main service pillars.",
+            "stats": "Company statistics."
+        },
+        "relationships": [
+            "Services map to the Service entity in the global data model."
+        ]
+    },
+    "history": [
+        {
+            "year": "1982",
+            "title": "Establishment",
+            "description": "Founded as 'Al Zahrani Contracting', focusing on small-scale projects."
+        },
+        {
+            "year": "2000",
+            "title": "Expansion",
+            "description": "Expanded operations to include complex MEP solutions for commercial buildings."
+        },
+        {
+            "year": "2021",
+            "title": "Major Projects",
+            "description": "Successfully executed MUVI Cinemas projects across the kingdom."
+        },
+        {
+            "year": "Present",
+            "title": "Triple Mirrors",
+            "description": "Rebranded to Triple Mirrors Contracting Co., delivering end-to-end MEP solutions."
+        }
+    ],
+    "vision": "To be sought out as the recognized and trusted firm in the industry and community, retaining developing, and attracting the best in committed construction leadership, and to drive deliberate intelligent growth to the company.",
+    "values": [
+        {
+            "title": "High-Skilled Team",
+            "description": "Designers, engineers, coordinators, and technicians monitoring all project phases."
+        },
+        {
+            "title": "Reliable Resources",
+            "description": "Providing all necessary support to accomplish client objectives efficiently."
+        },
+        {
+            "title": "Risk Mitigation",
+            "description": "Planning safety precautions to prevent any unpleasant popping-out situations."
+        },
+        {
+            "title": "After-Sales Support",
+            "description": "Ongoing support with our engineers and technicians during working hours."
+        }
+    ],
+    "services": [
+        {
+            "id": "mechanical",
+            "title": "Mechanical",
+            "description": "Complete mechanical engineering solutions for climate control.",
+            "features": [
+                "HVAC Systems",
+                "Ducting & Air Distribution",
+                "Chilled Water Systems",
+                "Ventilation"
+            ]
+        },
+        {
+            "id": "electrical",
+            "title": "Electrical",
+            "description": "Power and lighting solutions for modern infrastructure.",
+            "features": [
+                "High & Low Voltage Systems",
+                "Power Distribution",
+                "Lighting Control",
+                "Smart Home Integration"
+            ]
+        },
+        {
+            "id": "plumbing",
+            "title": "Plumbing",
+            "description": "Efficient water supply and safety systems.",
+            "features": [
+                "Fire Fighting Systems",
+                "Drainage & Sewage",
+                "Water Supply Networks",
+                "Sanitary Installation"
+            ]
+        },
+        {
+            "id": "maintenance",
+            "title": "Maintenance",
+            "description": "Ensuring the longevity and efficiency of your systems.",
+            "features": [
+                "Preventive Maintenance",
+                "Corrective Maintenance",
+                "Emergency Repairs",
+                "System Upgrades"
+            ]
+        }
+    ]
+}

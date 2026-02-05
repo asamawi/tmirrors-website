@@ -1,0 +1,48 @@
+{
+    "_meta": {
+        "models": {
+            "channels": "Direct communication methods.",
+            "projectTypes": "options for the inquiry form."
+        },
+        "relationships": []
+    },
+    "channels": [
+        {
+            "id": "whatsapp",
+            "label": "Chat on WhatsApp",
+            "value": "+966-504675392",
+            "icon": "MessageCircle",
+            "action": "https://wa.me/966504675392"
+        },
+        {
+            "id": "email",
+            "label": "Email Us",
+            "value": "tmirrors@yahoo.com",
+            "icon": "Mail",
+            "action": "mailto:tmirrors@yahoo.com"
+        },
+        {
+            "id": "phone",
+            "label": "Call Us",
+            "value": "+966-12-2616490",
+            "icon": "Phone",
+            "action": "tel:+966122616490"
+        },
+        {
+            "id": "location",
+            "label": "Visit Us",
+            "value": "Jeddah - Al Aziziya, Hassan Hadi Business Center, 1st Floor",
+            "icon": "MapPin",
+            "action": "https://maps.google.com/?q=Hassan+Hadi+Business+Center+Jeddah"
+        }
+    ],
+    "projectTypes": [
+        "Cinema Complex",
+        "Business Center",
+        "Residential Villa",
+        "Restaurant Chain",
+        "Hospital / Medical",
+        "Maintenance Contract",
+        "Other"
+    ]
+}

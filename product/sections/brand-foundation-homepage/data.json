@@ -1,0 +1,106 @@
+{
+    "_meta": {
+        "models": {
+            "hero": "Content for the main hero banners.",
+            "stats": "Key company metrics like years of experience.",
+            "services": "Summary of main service offerings.",
+            "projects": "Highlight projects displayed on the homepage.",
+            "clients": "Partner logos for social proof."
+        },
+        "relationships": [
+            "Featured projects link to the full Project Portfolio.",
+            "Services link to the Services page."
+        ]
+    },
+    "hero": {
+        "title": "MEP SOLUTIONS... SINCE",
+        "highlight": "1982",
+        "subtitle": "Triple Mirrors Contracting Co. provides high-quality mechanical, electrical, and plumbing solutions for cinemas, business centers, and residential complexes across Saudi Arabia.",
+        "primaryAction": "View Our Projects",
+        "secondaryAction": "Contact Us"
+    },
+    "stats": [
+        {
+            "label": "Years Experience",
+            "value": "40+"
+        },
+        {
+            "label": "Projects Executed",
+            "value": "100+"
+        },
+        {
+            "label": "ISO Certified",
+            "value": "Yes"
+        },
+        {
+            "label": "Qualified Technicians",
+            "value": "33+"
+        }
+    ],
+    "services": [
+        {
+            "id": "mech",
+            "title": "Mechanical",
+            "icon": "Fan",
+            "description": "HVAC, Ducting, Chilled Water Systems, and complete climate control solutions."
+        },
+        {
+            "id": "elec",
+            "title": "Electrical",
+            "icon": "Zap",
+            "description": "High/Low Voltage power distribution, lighting systems, and smart controls."
+        },
+        {
+            "id": "plum",
+            "title": "Plumbing",
+            "icon": "Droplet",
+            "description": "Fire fighting systems, drainage, water supply, and sanitary installations."
+        }
+    ],
+    "featuredProjects": [
+        {
+            "id": "proj-muvi",
+            "title": "MUVI Cinemas",
+            "location": "Yasmine Mall - Riyadh",
+            "image": "/assets/projects/muvi-cinema.jpg"
+        },
+        {
+            "id": "proj-zahran",
+            "title": "Zahran Business Center",
+            "location": "Jeddah",
+            "image": "/assets/projects/zahran-business.jpg"
+        },
+        {
+            "id": "proj-shayhana",
+            "title": "Shayhana Business Center",
+            "location": "My Clinic",
+            "image": "/assets/projects/shayhana.jpg"
+        }
+    ],
+    "clients": [
+        {
+            "name": "CiT",
+            "logo": "/assets/clients/cit.png"
+        },
+        {
+            "name": "First Fix",
+            "logo": "/assets/clients/first-fix.png"
+        },
+        {
+            "name": "Al Tazaj",
+            "logo": "/assets/clients/al-tazaj.png"
+        },
+        {
+            "name": "ICAD",
+            "logo": "/assets/clients/icad.png"
+        },
+        {
+            "name": "SBCM",
+            "logo": "/assets/clients/sbcm.png"
+        },
+        {
+            "name": "Arabian Food Supplies",
+            "logo": "/assets/clients/arabian-food.png"
+        }
+    ]
+}

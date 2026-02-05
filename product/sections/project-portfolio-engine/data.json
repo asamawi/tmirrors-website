@@ -1,0 +1,100 @@
+{
+    "_meta": {
+        "models": {
+            "projects": "The core portfolio of executed works.",
+            "filters": "Categories used to filter the project grid."
+        },
+        "relationships": [
+            "Projects belong to one or more Filters (Categories)."
+        ]
+    },
+    "filters": [
+        "All",
+        "Cinemas",
+        "Business Centers",
+        "Residential",
+        "Restaurants"
+    ],
+    "projects": [
+        {
+            "id": "muvi-yasmine",
+            "title": "MUVI Cinemas",
+            "location": "Yasmine Mall - Riyadh",
+            "category": "Cinemas",
+            "client": "MUVI",
+            "duration": "81 Days",
+            "scope": "First Fix (HVAC, Fire Fighting)",
+            "description": "Executed critical first-fix MEP installations for a high-traffic cinema complex, ensuring strict acoustic and safety compliance.",
+            "images": [
+                "/assets/projects/muvi-1.jpg",
+                "/assets/projects/muvi-2.jpg"
+            ]
+        },
+        {
+            "id": "zahran-business",
+            "title": "Zahran Business Center",
+            "location": "Jeddah",
+            "category": "Business Centers",
+            "client": "Zahran Group",
+            "duration": "120 Days",
+            "scope": "Full MEP Execution",
+            "description": "Comprehensive MEP execution for a premium office tower, including Loft offices and Delta Fitness Gym facilities.",
+            "images": [
+                "/assets/projects/zahran-1.jpg",
+                "/assets/projects/zahran-2.jpg"
+            ]
+        },
+        {
+            "id": "shayhana-clinic",
+            "title": "Shayhana Business Center",
+            "location": "Rented by My Clinic",
+            "category": "Business Centers",
+            "client": "Sheikh Saad Al Shomaisi",
+            "duration": "90 Days",
+            "scope": "HVAC & Plumbing",
+            "description": "Specialized MEP fit-out for a medical facility requiring sterile environment controls and precise climate management.",
+            "images": [
+                "/assets/projects/shayhana-1.jpg"
+            ]
+        },
+        {
+            "id": "al-tazaj-chain",
+            "title": "Al Tazaj Chain",
+            "location": "Makkah / Yanbu / Jeddah",
+            "category": "Restaurants",
+            "client": "Al Tazaj",
+            "duration": "Ongoing",
+            "scope": "Kitchen Ventilation & MEP",
+            "description": "Standardized MEP roll-out for multiple fast-food branches, focusing on high-efficiency kitchen ventilation and safety.",
+            "images": [
+                "/assets/projects/tazaj-1.jpg"
+            ]
+        },
+        {
+            "id": "jana-heights",
+            "title": "Jana Heights",
+            "location": "Jeddah",
+            "category": "Business Centers",
+            "client": "Private Developer",
+            "duration": "150 Days",
+            "scope": "Offices Building MEP",
+            "description": "Complete electrical and plumbing infrastructure for a modern multi-story office building.",
+            "images": [
+                "/assets/projects/jana-1.jpg"
+            ]
+        },
+        {
+            "id": "private-palace",
+            "title": "Private Palace",
+            "location": "Riyadh",
+            "category": "Residential",
+            "client": "Private Client",
+            "duration": "200 Days",
+            "scope": "Luxury Villa MEP",
+            "description": "High-end residential MEP installation including smart home systems and custom lighting.",
+            "images": [
+                "/assets/projects/villa-1.jpg"
+            ]
+        }
+    ]
+}
