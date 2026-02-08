@@ -17,6 +17,7 @@ export interface ServicePillar {
     id: string
     title: string
     description: string
+    image?: string
     features: string[]
 }
 

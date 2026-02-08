@@ -59,22 +59,22 @@
     ],
     "featuredProjects": [
         {
-            "id": "proj-muvi",
+            "id": "muvi-yasmine",
             "title": "MUVI Cinemas",
             "location": "Yasmine Mall - Riyadh",
-            "image": "/assets/projects/muvi-cinema.jpg"
+            "image": "https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=80"
         },
         {
-            "id": "proj-zahran",
+            "id": "zahran-business",
             "title": "Zahran Business Center",
             "location": "Jeddah",
-            "image": "/assets/projects/zahran-business.jpg"
+            "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
         },
         {
-            "id": "proj-shayhana",
+            "id": "shayhana-clinic",
             "title": "Shayhana Business Center",
             "location": "My Clinic",
-            "image": "/assets/projects/shayhana.jpg"
+            "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80"
         }
     ],
     "clients": [
