@@ -1,5 +1,5 @@
 import { Fan, Zap, Droplet, ArrowRight, Wrench } from 'lucide-react'
-import type { ServicesPreviewProps, ServiceSummary } from '../types'
+import type { ServicesPreviewProps } from '../types'
 
 const ICONS: Record<string, any> = {
     Fan,

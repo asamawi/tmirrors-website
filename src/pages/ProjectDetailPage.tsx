@@ -1,7 +1,7 @@
 import { useParams, useNavigate } from 'react-router-dom'
 import data from '@/../product/sections/project-portfolio-engine/data.json'
 import { ProjectDetail } from '@/../src/sections/project-portfolio-engine/components'
-import type { Project } from '@/../product/sections/project-portfolio-engine/types'
+import type { Project } from '../sections/project-portfolio-engine/types'
 
 const typedProjects = data.projects as unknown as Project[]
 

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import data from '@/../product/sections/project-portfolio-engine/data.json'
 import { ProjectGrid } from './components/ProjectGrid'
-import type { Project } from '../../product/sections/project-portfolio-engine/types'
+import type { Project } from './types'
 
 // Coerce the raw JSON data to match the strict TypeScript types
 // The JSON has string literals that TS treats as generic strings without assertion

@@ -1,6 +1,6 @@
 import data from '@/../product/sections/project-portfolio-engine/data.json'
 import { ProjectDetail } from './components/ProjectDetail'
-import type { Project } from '../../product/sections/project-portfolio-engine/types'
+import type { Project } from './types'
 
 // Coerce types again
 const typedProjects = data.projects as unknown as Project[]

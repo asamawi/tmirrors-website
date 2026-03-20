@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import data from '@/../product/sections/client-engagement-hub/data.json'
 import { ContactChannels, ContactForm, LocationMap } from './components'
-import type { InquiryFormState, ProjectType } from '../../product/sections/client-engagement-hub/types'
+import type { InquiryFormState, ProjectType } from './types'
 
 // Coerce types
 const projectTypes = data.projectTypes as ProjectType[]

@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react'
-import type { Project } from '../../../../product/sections/project-portfolio-engine/types'
+import type { Project } from '../types'
 
 interface ProjectCardProps {
     project: Project

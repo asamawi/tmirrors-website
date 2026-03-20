@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import data from '@/../product/sections/project-portfolio-engine/data.json'
 import { ProjectGrid } from '@/../src/sections/project-portfolio-engine/components'
 // Import Project interface properly to type cast the JSON
-import type { Project } from '@/../product/sections/project-portfolio-engine/types'
+import type { Project } from '../sections/project-portfolio-engine/types'
 
 const typedProjects = data.projects as unknown as Project[]
 

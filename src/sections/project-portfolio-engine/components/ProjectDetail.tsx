@@ -1,5 +1,5 @@
 import { ArrowLeft, Clock, MapPin, Building2, Wrench } from 'lucide-react'
-import type { ProjectDetailProps } from '../../../../product/sections/project-portfolio-engine/types'
+import type { ProjectDetailProps } from '../types'
 import { ProjectCard } from './ProjectCard'
 
 export function ProjectDetail({ project, relatedProjects, onClose }: ProjectDetailProps) {

@@ -13,29 +13,40 @@ export function HistoryTimeline({ events }: HistoryTimelineProps) {
                     </p>
                 </div>
 
-                <div className="relative mx-auto max-w-2xl lg:max-w-4xl">
-                    {/* Vertical line - hidden on mobile, visible on desktop */}
-                    <div className="absolute left-4 top-0 h-full w-0.5 bg-gradient-to-b from-amber-500/0 via-amber-500 to-amber-500/0 md:left-1/2 md:-ml-0.5" />
-
+                <div className="space-y-16 lg:space-y-24">
                     {events.map((event, index) => (
-                        <div key={event.year} className={`relative mb-12 md:mb-24 flex flex-col md:flex-row ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
+                        <div
+                            key={event.year}
+                            className={`flex flex-col gap-8 lg:gap-12 ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
+                                }`}
+                        >
+                            {/* Image */}
+                            <div className="lg:w-1/2">
+                                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-slate-200 shadow-xl ring-1 ring-slate-900/10">
+                                    {event.image ? (
+                                        <img
+                                            src={event.image}
+                                            alt={event.title}
+                                            className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                                        />
+                                    ) : (
+                                        <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-amber-500/20 to-slate-200">
+                                            <span className="text-6xl font-bold text-slate-300">{event.year}</span>
+                                        </div>
+                                    )}
+                                </div>
+                            </div>
 
-                            {/* Timeline Dot */}
-                            <div className="absolute left-4 top-0 -ml-1.5 h-3 w-3 rounded-full border-2 border-amber-500 bg-white shadow md:left-1/2 md:-ml-1.5" />
-
-                            {/* Spacer for desktop alignment */}
-                            <div className="hidden md:block md:w-1/2" />
-
-                            {/* Content Card */}
-                            <div className={`ml-12 md:ml-0 md:w-1/2 ${index % 2 === 0 ? 'md:pr-12 md:text-right' : 'md:pl-12 md:text-left'}`}>
-                                <div className="flex flex-col gap-1">
-                                    <span className="text-amber-500 font-bold tracking-widest text-sm uppercase font-heading">
+                            {/* Content */}
+                            <div className="lg:w-1/2 flex flex-col justify-center">
+                                <div className={`${index % 2 === 0 ? 'lg:pl-8' : 'lg:pr-8'}`}>
+                                    <div className="inline-flex items-center rounded-full bg-amber-500/10 px-4 py-1.5 text-sm font-bold text-amber-600 ring-1 ring-inset ring-amber-600/20 mb-4">
                                         {event.year}
-                                    </span>
-                                    <h3 className="text-xl font-bold text-slate-900 font-heading">
+                                    </div>
+                                    <h3 className="text-3xl font-bold text-slate-900 font-heading mb-4">
                                         {event.title}
                                     </h3>
-                                    <p className="mt-2 text-base leading-7 text-slate-600 font-body">
+                                    <p className="text-lg leading-8 text-slate-600 font-body">
                                         {event.description}
                                     </p>
                                 </div>

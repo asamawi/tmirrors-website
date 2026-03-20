@@ -1,4 +1,4 @@
-import type { ProjectGridProps } from '../../../../product/sections/project-portfolio-engine/types'
+import type { ProjectGridProps } from '../types'
 import { ProjectCard } from './ProjectCard'
 
 export function ProjectGrid({

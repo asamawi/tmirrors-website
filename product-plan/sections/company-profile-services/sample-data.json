@@ -1,0 +1,108 @@
+{
+    "_meta": {
+        "models": {
+            "history": "Timeline events showing the company's growth since 1982.",
+            "values": "Key reasons why clients choose Triple Mirrors.",
+            "services": "Detailed breakdown of the 4 main service pillars.",
+            "stats": "Company statistics."
+        },
+        "relationships": [
+            "Services map to the Service entity in the global data model."
+        ]
+    },
+    "history": [
+        {
+            "year": "1982",
+            "title": "Establishment",
+            "description": "Founded as 'Al Zahrani Contracting', focusing on small-scale projects.",
+            "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "year": "2000",
+            "title": "Expansion",
+            "description": "Expanded operations to include complex MEP solutions for commercial buildings.",
+            "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "year": "2021",
+            "title": "Major Projects",
+            "description": "Successfully executed MUVI Cinemas projects across the kingdom.",
+            "image": "https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "year": "Present",
+            "title": "Triple Mirrors",
+            "description": "Rebranded to Triple Mirrors Contracting Co., delivering end-to-end MEP solutions.",
+            "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+        }
+    ],
+    "vision": "To be sought out as the recognized and trusted firm in the industry and community, retaining developing, and attracting the best in committed construction leadership, and to drive deliberate intelligent growth to the company.",
+    "values": [
+        {
+            "title": "High-Skilled Team",
+            "description": "Designers, engineers, coordinators, and technicians monitoring all project phases."
+        },
+        {
+            "title": "Reliable Resources",
+            "description": "Providing all necessary support to accomplish client objectives efficiently."
+        },
+        {
+            "title": "Risk Mitigation",
+            "description": "Planning safety precautions to prevent any unpleasant popping-out situations."
+        },
+        {
+            "title": "After-Sales Support",
+            "description": "Ongoing support with our engineers and technicians during working hours."
+        }
+    ],
+    "services": [
+        {
+            "id": "mechanical",
+            "title": "Mechanical",
+            "description": "Complete mechanical engineering solutions for climate control.",
+            "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80",
+            "features": [
+                "HVAC Systems",
+                "Ducting & Air Distribution",
+                "Chilled Water Systems",
+                "Ventilation"
+            ]
+        },
+        {
+            "id": "electrical",
+            "title": "Electrical",
+            "description": "Power and lighting solutions for modern infrastructure.",
+            "image": "https://images.unsplash.com/photo-1498084393753-b411b2d26b34?auto=format&fit=crop&w=800&q=80",
+            "features": [
+                "High & Low Voltage Systems",
+                "Power Distribution",
+                "Lighting Control",
+                "Smart Home Integration"
+            ]
+        },
+        {
+            "id": "plumbing",
+            "title": "Plumbing",
+            "description": "Efficient water supply and safety systems.",
+            "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=80",
+            "features": [
+                "Fire Fighting Systems",
+                "Drainage & Sewage",
+                "Water Supply Networks",
+                "Sanitary Installation"
+            ]
+        },
+        {
+            "id": "maintenance",
+            "title": "Maintenance",
+            "description": "Ensuring the longevity and efficiency of your systems.",
+            "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+            "features": [
+                "Preventive Maintenance",
+                "Corrective Maintenance",
+                "Emergency Repairs",
+                "System Upgrades"
+            ]
+        }
+    ]
+}
